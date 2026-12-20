@@ -111,3 +111,7 @@ On phones (880 px wide or less, or 500 px tall or less) the whole card fits one 
 - Sizes scale with screen height (`svh`). Contact values are 18 px and the save label is 20 px.
 - Phones 620 px tall or less also drop the "Digital business card" label. On its side, the card splits into two columns.
 - The shell uses `min-height`, so it scrolls instead of clipping on very small screens (such as 320x480) or with enlarged text.
+
+### Desktop-site mode on phones
+
+With "Desktop site" on, a phone browser ignores the viewport tag and lays the page out 980 px wide or more, so the phone media query does not match. `app/phone.js` detects a tall, narrow touch screen that reports a wide page, turns on `app/phone.css`, and enlarges the page to fill the screen. This covers the card and the QR page.
