@@ -106,10 +106,11 @@ The QR studio switches to two columns at 881 px. At 900 px the columns are tight
 
 On phones (880 px wide or less, or 500 px tall or less) the whole card fits one screen with no scrolling. This replaces the earlier stacked phone layout.
 
-- The avatar sits beside the name. The save button and the email, phone and website rows stay visible below.
-- The section titles and the details header are hidden visually but kept for screen readers. The save note, the footer and the location row are removed, because the hero already shows the location.
-- Sizes scale with screen height (`svh`). Contact values are 18 px and the save label is 20 px.
-- Phones 620 px tall or less also drop the "Digital business card" label. On its side, the card splits into two columns.
+- The hero takes about the top third: avatar beside the name, then role and tagline.
+- Below it: the save button, the contact rows (which stretch to fill the screen), and the social buttons at the bottom.
+- Social buttons come from `social` in `app/card-data.js`. One to three links show icon and name; four or more show icons only. With none filled in, the row is hidden.
+- Section titles and the details header are hidden visually but kept for screen readers. The eyebrow, save note and footer are removed. Location shows once, as a contact row.
+- Contact values are 18 px and the save label is 20 px. On its side, the card splits into two columns.
 - The shell uses `min-height`, so it scrolls instead of clipping on very small screens (such as 320x480) or with enlarged text.
 
 ### Desktop-site mode on phones

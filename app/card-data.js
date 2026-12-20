@@ -18,8 +18,17 @@ window.CARD = {
   phone: "+1 267 377 2900",
   website: "https://felani.am",
 
-  // Optional. Leave blank to hide the row.
-  linkedin: "", // e.g. "https://www.linkedin.com/in/your-handle"
+  // Social links, shown as buttons at the bottom of the card in this order.
+  // Paste the full profile address. Blank ones stay hidden.
+  social: {
+    linkedin: "", // e.g. "https://www.linkedin.com/in/your-handle"
+    instagram: "",
+    facebook: "",
+    youtube: "",
+    tiktok: "",
+    x: "",
+    github: ""
+  },
 
   // Optional photo and monogram. Place the photo in app/assets/ first.
   // With no photo, the card shows your initials on a tape tile.

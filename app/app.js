@@ -84,7 +84,6 @@
     var email = core.normalizeEmail(data.email);
     var phoneHref = core.telHref(data.phone);
     var website = core.safeUrl(data.website, 'https://');
-    var linkedin = core.safeUrl(data.linkedin, 'https://');
 
     if (email) {
       rows.push({ icon: 'mail', label: 'Email', value: email, href: 'mailto:' + email });
@@ -95,13 +94,36 @@
     if (website) {
       rows.push({ icon: 'globe', label: 'Website', value: core.stripProtocol(website), href: website, external: true });
     }
-    if (linkedin) {
-      rows.push({ icon: 'linkedin', label: 'LinkedIn', value: core.stripProtocol(linkedin), href: linkedin, external: true });
-    }
     if (core.clean(data.location)) {
       rows.push({ icon: 'map-pin', label: 'Location', value: core.clean(data.location), href: '' });
     }
     return rows;
+  }
+
+  /* Up to three links show their names; more become icon-only buttons. */
+  function renderSocial(data) {
+    var links = core.socialLinks(data);
+    var list = byId('social-list');
+    if (!list) return;
+    list.textContent = '';
+    list.hidden = !links.length;
+    list.classList.toggle('social-list--labels', links.length <= 3);
+    links.forEach(function (link) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.className = 'social-link';
+      a.href = link.href;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.setAttribute('aria-label', link.label);
+      a.appendChild(makeIcon(link.key));
+      var label = document.createElement('span');
+      label.className = 'social-link__label';
+      label.textContent = link.label;
+      a.appendChild(label);
+      li.appendChild(a);
+      list.appendChild(li);
+    });
   }
 
   function showError() {
@@ -228,6 +250,7 @@
       setText('detail-count', '');
     }
 
+    renderSocial(card);
     setupSaveButton(name);
 
     var shell = byId('card');

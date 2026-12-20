@@ -666,6 +666,42 @@ a.detail-row:hover .detail-row__arrow {
   width: 18px;
   height: 18px;
 }
+.social-list {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.social-list li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--tile);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+.social-link:hover {
+  background: var(--tape);
+  color: var(--asphalt-950);
+}
+.social-link__label {
+  display: none;
+}
+.social-list--labels .social-link__label {
+  display: inline;
+}
+
 .detail-empty {
   padding: 22px 2px;
   font-size: 14px;
@@ -736,6 +772,7 @@ a.detail-row:hover .detail-row__arrow {
 /* Focus styles — visible on both light and dark surfaces */
 .save-button:focus-visible,
 .detail-row:focus-visible,
+.social-link:focus-visible,
 .skip-link:focus-visible,
 .topbar-link:focus-visible,
 .brand:focus-visible,

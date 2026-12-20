@@ -107,7 +107,7 @@
 - And external links include `rel="noopener noreferrer"`.
 
 **AC-004 Missing optional data (FR-004)**
-- Given `linkedin`, `company` or `tagline` is blank,
+- Given a `social` link, `company` or `tagline` is blank,
 - When the card renders,
 - Then the related row or text is hidden without leaving an empty separator.
 - Given all contact fields are blank, then one calm empty-state sentence is shown instead of an empty list.

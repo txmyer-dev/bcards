@@ -181,6 +181,31 @@
     return chunks.join('\r\n');
   }
 
+  var SOCIAL_LABELS = {
+    linkedin: 'LinkedIn',
+    instagram: 'Instagram',
+    facebook: 'Facebook',
+    youtube: 'YouTube',
+    tiktok: 'TikTok',
+    x: 'X',
+    github: 'GitHub'
+  };
+
+  /* Filled-in social profiles, in the order they appear in the card data. */
+  function socialLinks(card) {
+    var social = (card && card.social) || {};
+    return Object.keys(social)
+      .filter(function (key) {
+        return Object.prototype.hasOwnProperty.call(SOCIAL_LABELS, key);
+      })
+      .map(function (key) {
+        return { key: key, label: SOCIAL_LABELS[key], href: safeUrl(social[key], 'https://') };
+      })
+      .filter(function (link) {
+        return /^https?:/i.test(link.href);
+      });
+  }
+
   function buildVCard(card) {
     card = card || {};
     var name = clean(card.name);
@@ -190,7 +215,6 @@
     var phone = clean(card.phone).replace(/[\r\n]+/g, ' ');
     var email = normalizeEmail(card.email);
     var website = safeUrl(card.website, 'https://');
-    var linkedin = safeUrl(card.linkedin, 'https://');
     var tagline = clean(card.tagline);
     var location = clean(card.location);
 
@@ -210,7 +234,9 @@
     var notes = [];
     if (tagline) notes.push(tagline);
     if (location) notes.push('Based in ' + location);
-    if (linkedin) notes.push('LinkedIn: ' + linkedin);
+    socialLinks(card).forEach(function (link) {
+      notes.push(link.label + ': ' + link.href);
+    });
     if (notes.length) lines.push('NOTE:' + escapeVCard(notes.join('\n')));
 
     lines.push('END:VCARD');
@@ -230,6 +256,7 @@
     parseHttpUrl: parseHttpUrl,
     safeUrl: safeUrl,
     slugify: slugify,
+    socialLinks: socialLinks,
     splitName: splitName,
     stripProtocol: stripProtocol,
     telHref: telHref,
