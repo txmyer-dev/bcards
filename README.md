@@ -26,7 +26,7 @@ Other commands:
 
 ## Make it yours
 
-The checked-in identity is **sample data** (Maya Chen at Studio North, using `.example` email and website). Replace it before you share the card.
+This repo holds a real card, live at <https://card.felani.am/>. If you fork it, replace the details, the photo and the fixed text in `app/index.html` (title, link preview) with your own.
 
 1. Edit `app/card-data.js`. All fields are explained in comments there.
 2. Run `npm run sync`.

@@ -1,12 +1,12 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Chen;Maya;;;
-FN:Maya Chen
-ORG:Studio North
-TITLE:Product Designer
-TEL;TYPE=CELL,VOICE:+1 503 555 0142
-EMAIL;TYPE=INTERNET,WORK:maya@studionorth.example
-URL:https://studionorth.example
-NOTE:I turn messy product ideas into clear\, useful experiences.\nBased in 
- Portland\, OR
+N:Myers;Tony;;;
+FN:Tony Myers
+ORG:felani.am
+TITLE:Technical Architect
+TEL;TYPE=CELL,VOICE:+1 267 377 2900
+EMAIL;TYPE=INTERNET,WORK:info@felani.am
+URL:https://felani.am
+NOTE:I find what's holding a small business back\, then design and build wh
+ at fixes it.\nBased in Philadelphia\, PA
 END:VCARD
