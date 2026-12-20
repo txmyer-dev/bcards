@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Card QR code — Bcards</title>
+  <meta name="description" content="Generate and download a QR code for the digital business card, or print a small scan poster.">
+  <meta name="theme-color" content="#123329">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="qr-page">
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/><path d="m14 4-4 16"/></symbol>
+    <symbol id="icon-printer" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="9" rx="2"/><path d="M6 14h12v7H6z"/></symbol>
+    <symbol id="icon-alert-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+    <symbol id="icon-check-circle" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m22 4-10 10.01-3-3"/></symbol>
+    <symbol id="icon-lightbulb" viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></symbol>
+  </svg>
+
+  <header class="qr-topbar">
+    <a class="brand" href="index.html" aria-label="Bcards home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>bcards</span>
+    </a>
+    <a class="topbar-link" href="index.html">
+      <svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"></use></svg>
+      Preview card
+    </a>
+  </header>
+
+  <main class="qr-layout">
+    <section class="qr-poster" id="print-poster" aria-label="QR poster preview">
+      <p class="poster-brand"><span class="poster-brand__dot" aria-hidden="true"></span>Digital business card</p>
+      <div class="qr-frame" id="qr-frame">
+        <p class="qr-frame__empty">Add a card link to build the QR code.</p>
+      </div>
+      <div class="poster-caption">
+        <p class="poster-caption__name" id="qr-name">Maya Chen</p>
+        <p class="poster-caption__role" id="qr-role">Product Designer &middot; Studio North</p>
+      </div>
+      <p class="poster-instruction">Scan to save my contact</p>
+      <p class="poster-url" id="qr-url-display"></p>
+    </section>
+
+    <section class="qr-panel" aria-labelledby="qr-title">
+      <p class="eyebrow eyebrow--ink"><span class="eyebrow__dot" aria-hidden="true"></span>QR code</p>
+      <h1 id="qr-title">Put my card in their hands.</h1>
+      <p class="qr-lead">Print this code on a card, badge or table tent. One scan opens my card, and one tap saves my contact.</p>
+
+      <form class="url-form" id="url-form" novalidate>
+        <label for="card-url">Public card link</label>
+        <div class="url-form__row">
+          <input id="card-url" name="card-url" type="url" inputmode="url" autocomplete="url" spellcheck="false" placeholder="https://your-domain.com/" aria-describedby="url-help url-error">
+          <button class="btn btn--secondary" type="submit">Update</button>
+        </div>
+        <p class="field-help" id="url-help">Publish this folder first, then paste the public address. Leave blank to use the address in your browser.</p>
+        <p class="field-error" id="url-error" role="alert" hidden></p>
+      </form>
+
+      <div class="qr-status" id="qr-status" role="status" hidden></div>
+
+      <div class="qr-actions">
+        <button class="btn btn--primary" id="download-png" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>
+          Download PNG
+        </button>
+        <button class="btn btn--secondary" id="download-svg" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>
+          Download SVG
+        </button>
+        <button class="btn btn--secondary" id="print-qr" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#icon-printer"></use></svg>
+          Print poster
+        </button>
+      </div>
+
+      <div class="qr-tip">
+        <span class="qr-tip__icon" aria-hidden="true">
+          <svg class="icon"><use href="#icon-lightbulb"></use></svg>
+        </span>
+        <p><strong>Before you print:</strong> scan the code with your phone camera. Check that it opens the live card and the save button adds your contact.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="status-toast" id="status-toast" role="status" aria-live="polite"></div>
+
+  <script src="card-data.js"></script>
+  <script src="card-core.js"></script>
+  <script src="vendor/qrcode.js"></script>
+  <script src="qr.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "bcards",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A static digital business card with one-tap contact save and a print-ready QR code.",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/build-card.mjs",
+    "start": "node scripts/build-card.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

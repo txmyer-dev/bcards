@@ -1,0 +1,5 @@
+node_modules/
+.freebuff/
+.wrangler/
+.env*
+.DS_Store

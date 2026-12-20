@@ -1,0 +1,64 @@
+Card — Mobile (375×812)                                         [S1] Hero
++----------------------------------------------------------------------+
+|  * DIGITAL BUSINESS CARD                                             |
+|                                                                      |
+|  (O)  initials tile, 70×70, lime                                     |
+|                                                                      |
+|  Hello, I'm                                                          |
+|  Maya Chen                                                           |
+|  Product Designer  —  Studio North                                   |
+|  I turn messy product ideas into clear, useful experiences.          |
+|                                                                      |
+|  [*] Portland, OR                                                    |
++----------------------------------------------------------------------+
+   rounded bottom corners; dark pine hero; watermark initials
+
+[S2] Save block
++----------------------------------------------------------------------+
+|  — ONE TAP. NO TYPING.                                               |
+|  Save my details.                                                    |
+|                                                                      |
+|  +----------------------------------------------------------------+  |
+|  | [*]  Save to contacts                                     [->] |  |
+|  |      Name, phone, email and links                              |  |
+|  +----------------------------------------------------------------+  |
+|  No app or sign-up needed. Adds my details to your phone.            |
+|                                                                      |
+|  CONTACT DETAILS                                       4 details     |
+|  ----------------------------------------------------------------    |
+[S3] Contact rows
+|  [*] EMAIL      maya@studionorth.example                      [->]   |
+|  ----------------------------------------------------------------    |
+|  [*] PHONE      +1 503 555 0142                               [->]   |
+|  ----------------------------------------------------------------    |
+|  [*] WEBSITE    studionorth.example                           [->]   |
+|  ----------------------------------------------------------------    |
+|  [*] LOCATION   Portland, OR                                         |
+|                                                                      |
+|  [mark] Digital card · Maya Chen                                     |
++----------------------------------------------------------------------+
+
+Annotations
+A1: The save button sits at roughly y=536–612 on a 375×812 viewport, above the fold.
+A2: Long names, roles and taglines wrap. No truncation on contact values.
+A3: Optional rows (LinkedIn, company, location, tagline) are removed when blank.
+A4: Hover is not available on touch. Active press scales the button to 0.99.
+A5: Focus order: skip link → Save to contacts → each linked detail row → footer.
+A6: Website and LinkedIn open in a new tab; email and phone use native apps.
+
+States
+- Default: as drawn.
+- Busy: button reads "Opening contact…"; hint reads "Choose Add contact if your phone asks."; spinner replaces arrow; resets after 3.2 s or on pageshow.
+- Empty: if no contact rows exist, show one sentence: "Contact details are on the way. Use the save button to add my name to your phone."
+- Photo failed: initials tile replaces the photo.
+- Error: save block and detail list hidden; alert panel explains the problem and links to contact.vcf.
+- No JS: static sample content remains and a small note explains that details may be out of date.
+
+Flow hooks
+- Save button → native contact preview or download of contact.vcf (end of flow).
+- Detail rows → mailto:, tel:, website, LinkedIn.
+- QR studio is NOT linked from this screen.
+- Scan entry → this screen, from the printed QR.
+
+Related FRs
+FR-001, FR-002, FR-003, FR-004, FR-008, FR-009

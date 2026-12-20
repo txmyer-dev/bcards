@@ -1,0 +1,71 @@
+QR Studio — Mobile (375×812)                                   [S1] Poster
++----------------------------------------------------------------------+
+|  [mark] bcards                                  <- Preview card       |
+|                                                                      |
+|  +----------------------------------------------------------------+  |
+|  | [lime/pine top bar]                                            |  |
+|  |              * DIGITAL BUSINESS CARD                           |  |
+|  |                                                                |  |
+|  |        +--------------------------------------------+          |  |
+|  |        |                                            |          |  |
+|  |        |              [QR: 250×250]                 |          |  |
+|  |        |                                            |          |  |
+|  |        +--------------------------------------------+          |  |
+|  |                                                                |  |
+|  |                      Maya Chen                                 |  |
+|  |            Product Designer · Studio North                     |  |
+|  |                                                                |  |
+|  |              [ * SCAN TO SAVE MY CONTACT ]                     |  |
+|  |                     127.0.0.1:4173                             |  |
+|  +----------------------------------------------------------------+  |
+|                                                                      |
+[S2] QR controls
+|  * QR CODE                                                            |
+|  Put my card                                                         |
+|  in their hands.                                                     |
+|  Print this code on a card, badge or table tent. One scan opens my   |
+|  card, and one tap saves my contact.                                 |
+|                                                                      |
+|  PUBLIC CARD LINK                                                    |
+|  +------------------------------------------------+  [Button: Update] |
+|  | [Input: http://127.0.0.1:4173/]                 |                 |
+|  +------------------------------------------------+                 |
+|  Publish this folder first, then paste the public address.           |
+|                                                                      |
+|  [!] This is a local address. Phones cannot open it until the site   |
+|      is published. Paste the public link to print a working code.    |
+|                                                                      |
+|  +----------------------------------------------------------------+  |
+|  | [*] Download PNG                                               |  |
+|  +----------------------------------------------------------------+  |
+|  +-----------------------------+  +-----------------------------+    |
+|  | [*] Download SVG            |  | [*] Print poster            |    |
+|  +-----------------------------+  +-----------------------------+    |
+|                                                                      |
+|  [*] Before you print: scan the code with your phone camera. Check   |
+|      that it opens the live card and the save button adds your       |
+|      contact.                                                        |
++----------------------------------------------------------------------+
+
+Annotations
+A1: Poster comes first on mobile. Controls start below it, around y=666 on a 390×844 screen, so the owner sees the artifact before the settings.
+A2: The URL input and Update button share one row. Input grows; button stays 84 px wide. At ≤360 px, button padding tightens.
+A3: The QR frame is square. SVG scales to the frame width; the quiet zone is built into the SVG.
+A4: The local warning is amber. Success note is pale green. Field errors are red text below the help line.
+A5: Focus order: brand → Preview card → Public card link → Update → Download PNG → Download SVG → Print poster.
+
+States
+- Empty (no usable URL): frame shows "Add a card link to build the QR code."; export buttons show a toast and focus the field.
+- Invalid: frame clears to the empty message; inline red error; aria-invalid="true".
+- Local URL: warning note, QR still built and exportable for layout checks.
+- Public URL: success note "QR is ready. Scan it with a phone camera before you print."
+- Updating: QR swaps in place; toast "QR updated. Download it or print the poster."
+- Download: toast confirms PNG or SVG.
+
+Flow hooks
+- Brand / Preview card → card page.
+- Download PNG / SVG → local file.
+- Print poster → browser print dialog → A6 poster only.
+
+Related FRs
+FR-006, FR-007, FR-008

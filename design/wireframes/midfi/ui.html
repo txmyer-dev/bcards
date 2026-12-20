@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bcards — Mid-fi overview</title>
+  <style>
+    :root { --pine:#143a30; --ink:#15231e; --muted:#586860; --paper:#f6f1e7; --canvas:#eee8dc; --surface:#fffdf8; --lime:#d7f26b; --line:rgba(21,58,48,.14); }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--ink); background: linear-gradient(180deg,#f4efe4,#ebe5d8); line-height:1.6; }
+    .wrap { max-width: 1260px; margin: 0 auto; padding: 44px 24px 80px; }
+    .eyebrow { margin:0; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#46564e; }
+    h1 { margin:10px 0 12px; font-family:'Instrument Serif', Georgia, serif; font-weight:400; font-size:clamp(2.6rem,5vw,4.2rem); line-height:.98; letter-spacing:-.02em; }
+    .lead { margin:0; max-width:66ch; color:#46564e; }
+    nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    nav a { display:inline-flex; align-items:center; min-height:40px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:rgba(255,253,248,.7); color:var(--ink); font-size:13px; font-weight:600; text-decoration:none; }
+    nav a:hover { border-color:var(--pine); background:#fff; }
+    .screen { margin-top:52px; padding-top:30px; border-top:1px solid var(--line); }
+    .screen__head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 20px; margin-bottom:20px; }
+    .screen__head h2 { margin:0; font-family:'Instrument Serif', Georgia, serif; font-weight:400; font-size:2.1rem; line-height:1.05; }
+    .screen__head p { margin:0; color:var(--muted); font-size:13.5px; }
+    .frames { display:flex; flex-wrap:wrap; align-items:flex-start; gap:28px; }
+    .device-label { margin:0 0 9px; font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#46564e; }
+    .phone { width:403px; max-width:100%; padding:14px; border-radius:46px; background:#102d25; box-shadow:0 34px 60px -30px rgba(11,36,30,.55); }
+    .phone iframe { display:block; width:100%; height:720px; border:0; border-radius:33px; background:var(--paper); }
+    .browser { width:752px; max-width:100%; border-radius:16px; overflow:hidden; background:#102d25; box-shadow:0 34px 60px -30px rgba(11,36,30,.55); }
+    .browser__bar { display:flex; align-items:center; gap:7px; height:40px; padding:0 15px; background:#143a30; }
+    .dot { width:9px; height:9px; border-radius:50%; background:rgba(255,253,248,.28); }
+    .dot:first-child { background:#d7f26b; }
+    .url { flex:1; margin-left:10px; height:24px; padding:0 11px; border-radius:999px; background:rgba(255,253,248,.1); color:rgba(255,253,248,.8); font-size:11px; line-height:24px; }
+    .browser__view { height:466px; overflow:hidden; background:#eee8dc; }
+    .browser iframe { display:block; width:1100px; height:706px; border:0; transform:scale(.6636); transform-origin:top left; background:#eee8dc; }
+    .notes { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin-top:26px; }
+    .note { padding:18px 20px; border:1px solid var(--line); border-radius:18px; background:rgba(255,253,248,.72); }
+    .note h3 { margin:0 0 6px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#46564e; }
+    .note p { margin:0; font-size:13.5px; color:#36443d; }
+    .note strong { color:var(--ink); }
+    footer { margin-top:52px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:12.5px; }
+    @media (max-width:820px) { .browser { overflow-x:auto; } .browser__bar, .browser__view { min-width:752px; } }
+    @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Bcards &middot; Stage 4 &middot; Mid-fi</p>
+    <h1>Structure and states, before the paint.</h1>
+    <p class="lead">Two screens carry the whole MVP: the public card and the private QR studio. Each preview below is the live static prototype inside a phone frame and a browser frame. Tokens, component rules and annotations live beside them.</p>
+    <nav aria-label="Mid-fi documents">
+      <a href="tokens.md">Tokens</a>
+      <a href="components.md">Components</a>
+      <a href="screens/card.md">Card screen</a>
+      <a href="screens/qr.md">QR screen</a>
+      <a href="../../ui-design/mobile-ui-design.html">Hi-fi mobile designs</a>
+    </nav>
+
+    <section class="screen" aria-labelledby="card-title">
+      <div class="screen__head">
+        <h2 id="card-title">01 &middot; Card</h2>
+        <p>One h1. One primary action. Direct contact rows. No navigation, no link to the QR studio.</p>
+      </div>
+      <div class="frames">
+        <div>
+          <p class="device-label">Phone &middot; 375 &times; 812</p>
+          <div class="phone"><iframe src="../../../app/index.html" title="Card screen in a phone frame" loading="lazy"></iframe></div>
+        </div>
+        <div>
+          <p class="device-label">Browser &middot; 1440 &times; 900</p>
+          <div class="browser">
+            <div class="browser__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">card.your-domain.com</span></div>
+            <div class="browser__view"><iframe src="../../../app/index.html" title="Card screen in a browser frame" loading="lazy"></iframe></div>
+          </div>
+        </div>
+      </div>
+      <div class="notes">
+        <div class="note"><h3>Above the fold</h3><p>At 375 &times; 812 the save button sits at roughly <strong>y=536&ndash;612</strong>. A visitor can act before any scroll.</p></div>
+        <div class="note"><h3>Content rules</h3><p>Blank optional fields disappear with their separators. Long names and contact values wrap; nothing essential truncates.</p></div>
+        <div class="note"><h3>States</h3><p>Busy label on save, empty list sentence, photo fallback to initials, alert panel when data is missing, noscript note.</p></div>
+      </div>
+    </section>
+
+    <section class="screen" aria-labelledby="qr-title">
+      <div class="screen__head">
+        <h2 id="qr-title">02 &middot; QR studio</h2>
+        <p>Poster first on mobile. Controls below. Local links get a warning before anyone prints a dead code.</p>
+      </div>
+      <div class="frames">
+        <div>
+          <p class="device-label">Phone &middot; 375 &times; 812</p>
+          <div class="phone"><iframe src="../../../app/qr.html" title="QR studio in a phone frame" loading="lazy"></iframe></div>
+        </div>
+        <div>
+          <p class="device-label">Browser &middot; 1440 &times; 900</p>
+          <div class="browser">
+            <div class="browser__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">card.your-domain.com/qr.html</span></div>
+            <div class="browser__view"><iframe src="../../../app/qr.html" title="QR studio in a browser frame" loading="lazy"></iframe></div>
+          </div>
+        </div>
+      </div>
+      <div class="notes">
+        <div class="note"><h3>States</h3><p>Empty frame, local warning, ready note, inline URL error, toast on update, PNG and SVG download feedback.</p></div>
+        <div class="note"><h3>Guards</h3><p>Reject spaces, single-label hosts, non-http(s) links. Warn on localhost, 127.0.0.1 and .local. Clear the QR on error.</p></div>
+        <div class="note"><h3>Print</h3><p>A6 portrait with only the poster visible: 72 mm QR frame, serif name, instruction pill, small URL.</p></div>
+      </div>
+    </section>
+
+    <footer>Open this file from disk to load the live frames. In the deployed app, only <code>app/</code> is needed. Tokens and component rules: <a href="tokens.md">tokens.md</a>, <a href="components.md">components.md</a>.</footer>
+  </div>
+</body>
+</html>
