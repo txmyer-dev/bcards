@@ -32,6 +32,7 @@
 
   function detailRow(options) {
     var li = document.createElement('li');
+    li.className = 'detail-item detail-item--' + options.icon;
     var tag = options.href ? 'a' : 'div';
     var row = document.createElement(tag);
     row.className = 'detail-row' + (options.href ? '' : ' detail-row--static');

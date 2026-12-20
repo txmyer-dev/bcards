@@ -101,3 +101,13 @@ The QR studio switches to two columns at 881 px. At 900 px the columns are tight
 - [ ] Long email and URL wrap, not clip.
 - [ ] Missing optional data leaves no gap or dangling separator.
 - [ ] Printed poster keeps the full quiet zone and fits on one A6 page.
+
+## Phone card: one screen
+
+On phones (880 px wide or less, or 500 px tall or less) the whole card fits one screen with no scrolling. This replaces the earlier stacked phone layout.
+
+- The avatar sits beside the name. The save button and the email, phone and website rows stay visible below.
+- The section titles and the details header are hidden visually but kept for screen readers. The save note, the footer and the location row are removed, because the hero already shows the location.
+- Sizes scale with screen height (`svh`). Contact values are 18 px and the save label is 20 px.
+- Phones 620 px tall or less also drop the "Digital business card" label. On its side, the card splits into two columns.
+- The shell uses `min-height`, so it scrolls instead of clipping on very small screens (such as 320x480) or with enlarged text.
