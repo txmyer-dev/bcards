@@ -3,7 +3,7 @@ QR Studio — Mobile (375×812)                                   [S1] Poster
 |  [mark] bcards                                  <- Preview card       |
 |                                                                      |
 |  +----------------------------------------------------------------+  |
-|  | [lime/pine top bar]                                            |  |
+|  | [tape/asphalt top bar]                                            |  |
 |  |              * DIGITAL BUSINESS CARD                           |  |
 |  |                                                                |  |
 |  |        +--------------------------------------------+          |  |

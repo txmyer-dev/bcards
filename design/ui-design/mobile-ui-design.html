@@ -8,17 +8,17 @@
     @font-face { font-family:'Instrument Serif'; src:url('../../app/assets/fonts/instrument-serif-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap; }
     @font-face { font-family:'Manrope'; src:url('../../app/assets/fonts/manrope-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap; }
     @font-face { font-family:'Manrope'; src:url('../../app/assets/fonts/manrope-latin-700-normal.woff2') format('woff2'); font-weight:700; font-display:swap; }
-    :root { --pine:#143a30; --ink:#15231e; --muted:#586860; --muted-strong:#46564e; --paper:#f6f1e7; --lime:#d7f26b; --line:rgba(21,58,48,.14); }
+    :root { --asphalt:#1f2224; --ink:#15171a; --muted:#5b5f5e; --muted-strong:#474b4a; --paper:#f7f7f3; --tape:#f0b323; --line:rgba(21,23,26,.14); }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--ink); line-height:1.6; background:radial-gradient(700px 500px at 0% 0%, rgba(215,242,107,.22), transparent 60%), radial-gradient(700px 600px at 100% 100%, rgba(20,58,48,.1), transparent 60%), #efe9dd; }
+    body { margin:0; font-family:Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--ink); line-height:1.6; background:radial-gradient(700px 500px at 0% 0%, rgba(240,179,35,.22), transparent 60%), radial-gradient(700px 600px at 100% 100%, rgba(21,23,26,.1), transparent 60%), #e6e6e1; }
     .wrap { max-width:1280px; margin:0 auto; padding:30px 24px 64px; }
     .topline { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
     .brand { display:inline-flex; align-items:center; gap:10px; color:var(--ink); font-weight:700; text-decoration:none; }
-    .brand__mark { display:grid; place-items:center; width:32px; height:32px; border-radius:10px; background:var(--pine); }
-    .brand__mark::before { content:''; width:14px; height:10px; border-radius:3px; background:var(--lime); }
+    .brand__mark { display:grid; place-items:center; width:32px; height:32px; border-radius:10px; background:var(--asphalt); }
+    .brand__mark::before { content:''; width:14px; height:10px; border-radius:3px; background:var(--tape); }
     .back { display:inline-flex; align-items:center; min-height:40px; padding:0 12px; border-radius:10px; color:var(--ink); font-size:13px; font-weight:600; text-decoration:none; }
-    .back:hover { background:rgba(255,253,248,.7); }
-    :focus-visible { outline:3px solid #1f6f5c; outline-offset:3px; }
+    .back:hover { background:rgba(247,247,243,.7); }
+    :focus-visible { outline:3px solid #15171a; outline-offset:3px; }
     .eyebrow { margin:34px 0 0; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--muted-strong); }
     h1 { margin:10px 0 12px; font-family:'Instrument Serif', Georgia, serif; font-weight:400; font-size:clamp(2.6rem,5vw,4.1rem); line-height:.98; letter-spacing:-.025em; }
     .lead { margin:0; max-width:64ch; color:var(--muted-strong); }
@@ -27,12 +27,12 @@
     .screen__label { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:10px; }
     .screen__label strong { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); }
     .screen__label span { font-size:12px; color:var(--muted); }
-    .phone { padding:12px; border-radius:44px; background:var(--pine); box-shadow:0 36px 64px -32px rgba(11,36,30,.6); }
+    .phone { padding:12px; border-radius:44px; background:var(--asphalt); box-shadow:0 36px 64px -32px rgba(21,23,26,.6); }
     .phone iframe { display:block; width:375px; max-width:100%; height:812px; border:0; border-radius:33px; background:var(--paper); }
     .caption { margin:14px 2px 0; font-size:13px; color:var(--muted-strong); line-height:1.6; }
     .caption strong { color:var(--ink); }
     .specs { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:28px; }
-    .spec { padding:16px 18px; border:1px solid var(--line); border-radius:18px; background:rgba(255,253,248,.72); }
+    .spec { padding:16px 18px; border:1px solid var(--line); border-radius:18px; background:rgba(247,247,243,.72); }
     .spec h2 { margin:0 0 5px; font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted-strong); }
     .spec p { margin:0; font-size:13px; color:var(--muted-strong); line-height:1.6; }
     footer { margin-top:34px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:12.5px; }
@@ -66,7 +66,7 @@
 
     <div class="specs">
       <div class="spec"><h2>Frame</h2><p>375 &times; 812 viewport, 22 px side padding, 32 px hero bottom radius, 44 px phone shell in this document only.</p></div>
-      <div class="spec"><h2>Color</h2><p>Pine hero, warm paper panel, lime accent used as fill. Cream on pine 12.3:1; ink on paper 14.5:1; muted on paper 5.2:1.</p></div>
+      <div class="spec"><h2>Color</h2><p>Asphalt hero, warm paper panel, tape accent used as fill. Cream on asphalt 12.3:1; ink on paper 14.5:1; muted on paper 5.2:1.</p></div>
       <div class="spec"><h2>Type</h2><p>Instrument Serif for the name and panel title; Manrope for role, buttons, labels and values. Never all-caps values.</p></div>
       <div class="spec"><h2>Motion</h2><p>One quiet enter, hover lift on the save button and rows, spinner while opening contacts. Reduced motion removes all of it.</p></div>
       <div class="spec"><h2>No scrollbars on UI</h2><p>The app has no custom scrollbars. The inner frames scroll only because this is a fixed-height design document.</p></div>

@@ -23,15 +23,15 @@ Card — Desktop (1440×900)                           [S1] Hero | [S2][S3] Pane
 |  |                                            |  |  [mark] Digital card · Maya Chen     |  |
 |  +--------------------------------------------+  +--------------------------------------+  |
 +------------------------------------------------------------------------------------------+
-      dark pine, rounded left                           warm paper, rounded right
+      dark asphalt, rounded left                           warm paper, rounded right
       ~562 px wide, min-height 700                     ~498 px wide, same height
 
 Annotations
 A1: Shell is 1060 px wide, centered on a warm canvas with two soft radial washes. Radius 36 px, soft large shadow.
 A2: Hero and panel are equal height on desktop; shell fits within a 900 px tall viewport with 100 px top offset.
-A3: Hover on Save lifts 2 px and rotates the icon tile -4°. Hover on a row tints the row and turns the icon tile dark with a lime icon.
+A3: Hover on Save lifts 2 px and rotates the icon tile -4°. Hover on a row tints the row and turns the icon tile dark with a tape icon.
 A4: At widths 881–980 px, padding tightens and the save button's round arrow is hidden. Below 881 px, the layout stacks.
-A5: Focus ring is 3 px #1F6F5C with 3 px offset on light surfaces; the same geometry works on paper and canvas.
+A5: Focus ring is 3 px #15171A with 3 px offset on light surfaces; the same geometry works on paper and canvas.
 
 States
 - Default: as drawn.

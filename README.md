@@ -32,7 +32,7 @@ This repo holds a real card, live at <https://card.felani.am/>. If you fork it, 
 2. Run `npm run sync`.
 3. Refresh the page. If `npm start` is running, run `npm run sync` in a second terminal after each edit so `contact.vcf` matches.
 
-Optional: put a square photo in `app/assets/` and set `photo: "assets/your-photo.jpg"`. Without a photo, the card shows your initials on a lime tile.
+Optional: put a square photo in `app/assets/` and set `photo: "assets/your-photo.jpg"`. Without a photo, the card shows your initials on a tape tile.
 
 ## Publish and print the QR code
 

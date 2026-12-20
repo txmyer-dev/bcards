@@ -14,10 +14,10 @@
 
 | Area | Component | Content / props |
 |---|---|---|
-| Hero | Eyebrow | Lime dot + "Digital business card" |
-| Hero | Avatar | 84 px desktop / 70 px mobile; photo if set, else lime initials tile; aria-hidden initials |
+| Hero | Eyebrow | Tape dot + "Digital business card" |
+| Hero | Avatar | 84 px desktop / 70 px mobile; photo if set, else tape initials tile; aria-hidden initials |
 | Hero | H1 | `name`; Instrument Serif; 50–58 px mobile, 64–78 px desktop |
-| Hero | Role line | `role` + 18 px lime separator + `company`; missing parts hidden with the separator |
+| Hero | Role line | `role` + 18 px tape separator + `company`; missing parts hidden with the separator |
 | Hero | Tagline | `tagline`, max 38ch, hidden when blank |
 | Hero | Location | Pin icon + `location`, hidden when blank |
 | Hero | Watermark | Decorative initials at 5% cream, bottom-right, aria-hidden |
@@ -64,7 +64,7 @@
 
 - One `h1` (name); section headings are `h2`.
 - Landmarks: `<main>`, two labelled `<section>` regions, `<footer>`.
-- Text contrast: cream/hero 12.3:1; secondary hero text 7.8:1; ink/paper 14.5:1; muted/paper 5.2:1.
+- Text contrast: cream/hero 14.5:1; secondary hero text 8.6:1; ink/paper 16.7:1; muted/paper 6.0:1.
 - Target heights: save 74–78 px; rows 64–68 px; skip link 40+ px.
 - Detail rows include the label in their accessible name.
 - Decorative SVG sprite and icons are `aria-hidden`; icons use `currentColor`.

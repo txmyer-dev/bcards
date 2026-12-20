@@ -43,25 +43,25 @@ Rules: display headings use `letter-spacing: -0.025em`, `text-wrap: balance`, an
 
 | Token | Hex / value | Role | Tailwind / shadcn mapping |
 |---|---|---|---|
-| `pine-950` | `#0B241E` | Deepest text on lime | `--primary-foreground` |
-| `pine-900` | `#102D25` | Toast, deep button stop | `--primary` |
-| `pine-800` | `#143A30` | Hero base, button surface | `--primary` |
-| `pine-700` | `#1C4A3E` | Inline accent, borders on light | `--ring` alt |
-| `ink` | `#15231E` | Primary text on paper | `--foreground` |
-| `muted` | `#586860` | Notes, hints, footer | `--muted-foreground` |
-| `muted-strong` | `#46564E` | Section labels, leads | `--secondary-foreground` |
-| `paper` | `#F6F1E7` | Panel and mobile page background | `--background` |
-| `canvas` | `#EEE8DC` | Desktop page backdrop | `--muted` |
-| `surface` | `#FFFDF8` | Poster, inputs, secondary buttons | `--card` |
-| `cream` | `#FFFDF8` | Text on dark | `--primary-foreground` |
-| `lime` | `#D7F26B` | Brand accent: icon tile, dots, separators | `--accent` |
-| `hero-muted` | `rgba(255,253,248,.76)` | Secondary text on hero | `--muted-foreground` on dark |
-| `line` | `rgba(21,58,48,.11)` | Row dividers | `--border` |
-| `line-strong` | `rgba(21,58,48,.20)` | Section divider, input border | `--input` |
-| `focus` | `#1F6F5C` | Focus ring on light | `--ring` |
+| `asphalt-950` | `#15171A` | Deepest text on tape | `--primary-foreground` |
+| `asphalt-900` | `#15171A` | Toast, deep button stop | `--primary` |
+| `asphalt-800` | `#1F2224` | Hero base, button surface | `--primary` |
+| `asphalt-700` | `#3A3D3E` | Inline accent, borders on light | `--ring` alt |
+| `ink` | `#15171A` | Primary text on paper | `--foreground` |
+| `muted` | `#5b5f5e` | Notes, hints, footer | `--muted-foreground` |
+| `muted-strong` | `#474B4A` | Section labels, leads | `--secondary-foreground` |
+| `paper` | `#F7F7F3` | Panel and mobile page background | `--background` |
+| `canvas` | `#E6E6E1` | Desktop page backdrop | `--muted` |
+| `surface` | `#FCFCFA` | Poster, inputs, secondary buttons | `--card` |
+| `cream` | `#FCFCFA` | Text on dark | `--primary-foreground` |
+| `tape` | `#F0B323` | Brand accent: icon tile, dots, separators | `--accent` |
+| `hero-muted` | `rgba(247,247,243,.76)` | Secondary text on hero | `--muted-foreground` on dark |
+| `line` | `rgba(21,23,26,.11)` | Row dividers | `--border` |
+| `line-strong` | `rgba(21,23,26,.20)` | Section divider, input border | `--input` |
+| `focus` | `#15171A` | Focus ring on light | `--ring` |
 | `danger` / `danger-bg` | `#A63D2A` / `#FBEAE5` | Error text, error panel | `--destructive` |
-| `warning-ink` / `warning-bg` | `#5B4510` / `#FFF3D4` | Local-address note | `--warning` pair |
-| `success-ink` / `success-bg` | `#15543F` / `#E2F2E9` | Ready note | `--success` pair |
+| `warning-ink` / `warning-bg` | `#7A4700` / `#FBF0D5` | Local-address note | `--warning` pair |
+| `success-ink` / `success-bg` | `#266B43` / `#E2EEE5` | Ready note | `--success` pair |
 
 ## Radius
 
@@ -79,10 +79,10 @@ Rules: display headings use `letter-spacing: -0.025em`, `text-wrap: balance`, an
 
 | Token | Value | Use |
 |---|---|---|
-| `shadow-sm` | `0 8px 20px -12px rgba(11,36,30,.20)` | Inputs, small lifts |
-| `shadow-button` | `0 16px 30px -14px rgba(11,36,30,.55), inset 0 1px 0 rgba(255,255,255,.12)` | Save button, primary QR button |
-| `shadow-poster` | `0 36px 70px -34px rgba(11,36,30,.42), 0 8px 20px -12px rgba(11,36,30,.20)` | QR poster |
-| `shadow-card` | `0 40px 80px -36px rgba(11,36,30,.45), 0 12px 24px -16px rgba(11,36,30,.25)` | Desktop card shell |
+| `shadow-sm` | `0 8px 20px -12px rgba(21,23,26,.20)` | Inputs, small lifts |
+| `shadow-button` | `0 16px 30px -14px rgba(21,23,26,.55), inset 0 1px 0 rgba(255,255,255,.12)` | Save button, primary QR button |
+| `shadow-poster` | `0 36px 70px -34px rgba(21,23,26,.42), 0 8px 20px -12px rgba(21,23,26,.20)` | QR poster |
+| `shadow-card` | `0 40px 80px -36px rgba(21,23,26,.45), 0 12px 24px -16px rgba(21,23,26,.25)` | Desktop card shell |
 
 ## Motion
 

@@ -5,34 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bcards — Mid-fi overview</title>
   <style>
-    :root { --pine:#143a30; --ink:#15231e; --muted:#586860; --paper:#f6f1e7; --canvas:#eee8dc; --surface:#fffdf8; --lime:#d7f26b; --line:rgba(21,58,48,.14); }
+    :root { --asphalt:#1f2224; --ink:#15171a; --muted:#5b5f5e; --paper:#f7f7f3; --canvas:#e6e6e1; --surface:#fcfcfa; --tape:#f0b323; --line:rgba(21,23,26,.14); }
     * { box-sizing: border-box; }
-    body { margin:0; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--ink); background: linear-gradient(180deg,#f4efe4,#ebe5d8); line-height:1.6; }
+    body { margin:0; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--ink); background: linear-gradient(180deg,#f4efe4,#deded8); line-height:1.6; }
     .wrap { max-width: 1260px; margin: 0 auto; padding: 44px 24px 80px; }
-    .eyebrow { margin:0; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#46564e; }
+    .eyebrow { margin:0; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#474b4a; }
     h1 { margin:10px 0 12px; font-family:'Instrument Serif', Georgia, serif; font-weight:400; font-size:clamp(2.6rem,5vw,4.2rem); line-height:.98; letter-spacing:-.02em; }
-    .lead { margin:0; max-width:66ch; color:#46564e; }
+    .lead { margin:0; max-width:66ch; color:#474b4a; }
     nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
-    nav a { display:inline-flex; align-items:center; min-height:40px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:rgba(255,253,248,.7); color:var(--ink); font-size:13px; font-weight:600; text-decoration:none; }
-    nav a:hover { border-color:var(--pine); background:#fff; }
+    nav a { display:inline-flex; align-items:center; min-height:40px; padding:0 14px; border:1px solid var(--line); border-radius:999px; background:rgba(247,247,243,.7); color:var(--ink); font-size:13px; font-weight:600; text-decoration:none; }
+    nav a:hover { border-color:var(--asphalt); background:#fff; }
     .screen { margin-top:52px; padding-top:30px; border-top:1px solid var(--line); }
     .screen__head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 20px; margin-bottom:20px; }
     .screen__head h2 { margin:0; font-family:'Instrument Serif', Georgia, serif; font-weight:400; font-size:2.1rem; line-height:1.05; }
     .screen__head p { margin:0; color:var(--muted); font-size:13.5px; }
     .frames { display:flex; flex-wrap:wrap; align-items:flex-start; gap:28px; }
-    .device-label { margin:0 0 9px; font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#46564e; }
-    .phone { width:403px; max-width:100%; padding:14px; border-radius:46px; background:#102d25; box-shadow:0 34px 60px -30px rgba(11,36,30,.55); }
+    .device-label { margin:0 0 9px; font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#474b4a; }
+    .phone { width:403px; max-width:100%; padding:14px; border-radius:46px; background:#15171a; box-shadow:0 34px 60px -30px rgba(21,23,26,.55); }
     .phone iframe { display:block; width:100%; height:720px; border:0; border-radius:33px; background:var(--paper); }
-    .browser { width:752px; max-width:100%; border-radius:16px; overflow:hidden; background:#102d25; box-shadow:0 34px 60px -30px rgba(11,36,30,.55); }
-    .browser__bar { display:flex; align-items:center; gap:7px; height:40px; padding:0 15px; background:#143a30; }
-    .dot { width:9px; height:9px; border-radius:50%; background:rgba(255,253,248,.28); }
-    .dot:first-child { background:#d7f26b; }
-    .url { flex:1; margin-left:10px; height:24px; padding:0 11px; border-radius:999px; background:rgba(255,253,248,.1); color:rgba(255,253,248,.8); font-size:11px; line-height:24px; }
-    .browser__view { height:466px; overflow:hidden; background:#eee8dc; }
-    .browser iframe { display:block; width:1100px; height:706px; border:0; transform:scale(.6636); transform-origin:top left; background:#eee8dc; }
+    .browser { width:752px; max-width:100%; border-radius:16px; overflow:hidden; background:#15171a; box-shadow:0 34px 60px -30px rgba(21,23,26,.55); }
+    .browser__bar { display:flex; align-items:center; gap:7px; height:40px; padding:0 15px; background:#1f2224; }
+    .dot { width:9px; height:9px; border-radius:50%; background:rgba(247,247,243,.28); }
+    .dot:first-child { background:#f0b323; }
+    .url { flex:1; margin-left:10px; height:24px; padding:0 11px; border-radius:999px; background:rgba(247,247,243,.1); color:rgba(247,247,243,.8); font-size:11px; line-height:24px; }
+    .browser__view { height:466px; overflow:hidden; background:#e6e6e1; }
+    .browser iframe { display:block; width:1100px; height:706px; border:0; transform:scale(.6636); transform-origin:top left; background:#e6e6e1; }
     .notes { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin-top:26px; }
-    .note { padding:18px 20px; border:1px solid var(--line); border-radius:18px; background:rgba(255,253,248,.72); }
-    .note h3 { margin:0 0 6px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#46564e; }
+    .note { padding:18px 20px; border:1px solid var(--line); border-radius:18px; background:rgba(247,247,243,.72); }
+    .note h3 { margin:0 0 6px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#474b4a; }
     .note p { margin:0; font-size:13.5px; color:#36443d; }
     .note strong { color:var(--ink); }
     footer { margin-top:52px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:12.5px; }

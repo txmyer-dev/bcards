@@ -4,9 +4,9 @@ Target: **WCAG 2.2 AA**. Scope: card page and QR studio. Design guidance follows
 
 ## Perceivable
 
-- [x] **Contrast, normal text:** lowest body pair is muted on paper at 5.23:1; QR canvas body 6.43:1; warning 8.26:1; success 7.64:1; error 5.42:1. See `color-roles.md` for the full table.
-- [x] **Contrast, large text:** hero name 12.31:1; panel title 14.45:1.
-- [x] **Contrast, non-text:** focus ring 5.35:1; input border on surface/paper distinguishable; button surfaces differ from panels by gradient and shadow. Placeholder `#62716A` is 5.05:1.
+- [x] **Contrast, normal text:** lowest body pair is muted on paper at 6.03:1; QR canvas body 7.07:1; warning 6.79:1; success 5.39:1; error 5.42:1. See `color-roles.md` for the full table.
+- [x] **Contrast, large text:** hero name 14.48:1; panel title 16.72:1.
+- [x] **Contrast, non-text:** focus ring 5.35:1; input border on surface/paper distinguishable; button surfaces differ from panels by gradient and shadow. Placeholder `#646867` is 5.50:1.
 - [x] **Color is not the only signal:** status notes pair an icon and text with color; link rows use labels and arrow icons; the error field uses text and `aria-invalid`.
 - [x] **Text resize:** sizes use rem/clamp and layouts wrap; no fixed-height text containers. Checked at default zoom only; run 200% browser zoom before launch.
 - [x] **Reflow:** layout stacks at ≤880 px and uses fluid widths; no horizontal scroll observed at 390 px and 1440 px; 320 px uses tighter padding.
@@ -18,7 +18,7 @@ Target: **WCAG 2.2 AA**. Scope: card page and QR studio. Design guidance follows
 
 - [x] **Keyboard:** every action is a native link or button, or a native input in a form. No custom key handlers.
 - [x] **Focus order:** card: skip link → Save to contacts → each linked detail row. QR: brand → Preview card → Public card link → Update → Download PNG → Download SVG → Print poster.
-- [x] **Focus visible:** 3 px `#1F6F5C` outline with 3 px offset; skip link slides in at top-left. Not removed by any rule.
+- [x] **Focus visible:** 3 px `#15171A` outline with 3 px offset; skip link slides in at top-left. Not removed by any rule.
 - [x] **Skip link:** first focusable element on the card jumps to `#contact-details`.
 - [x] **Target size:** save button 74–78 px tall; detail rows 64–68 px; QR buttons and input 52 px; top bar links 44 px; skip link 40+ px. All exceed the 24 px WCAG 2.2 minimum and the project's 44 px goal.
 - [x] **No keyboard trap:** no modal in the app; print dialog is browser-owned.

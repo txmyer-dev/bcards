@@ -19,7 +19,7 @@
 | Poster | Brand line | Dot + "Digital business card" |
 | Poster | QR frame | 14 px padding, 20 px radius, inline SVG QR, title "Scan to open {name}’s digital card" |
 | Poster | Name / role | Serif name + `{role} · {company}` |
-| Poster | Instruction pill | Lime dot + "Scan to save my contact" |
+| Poster | Instruction pill | Tape dot + "Scan to save my contact" |
 | Poster | URL text | Host + path without protocol or trailing slash |
 | Panel | Eyebrow + h1 | "QR code" + "Put my card in their hands." |
 | Panel | Lead | One sentence on print use and one-tap save |

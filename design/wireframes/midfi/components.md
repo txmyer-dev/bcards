@@ -26,7 +26,7 @@ The gallery in `design/ui-design/component-gallery.html` renders the library-onl
 
 **Variants**
 
-- `save-button`: full-width, 74–78 px tall, dark pine gradient, lime icon tile, cream text, two-line label + hint, round arrow tile.
+- `save-button`: full-width, 74–78 px tall, solid amber fill, asphalt icon tile with amber icon, ink text, two-line label + hint, round arrow tile.
 - `btn--primary`: 52 px tall, dark gradient, cream label, optional icon.
 - `btn--secondary`: 52 px tall, surface background, 1.5 px `line-strong` border, ink label.
 
@@ -35,8 +35,8 @@ The gallery in `design/ui-design/component-gallery.html` renders the library-onl
 | State | Visual |
 |---|---|
 | Default | Resting shadow; radius 20 px (save) or 14 px (qr). |
-| Hover | Save lifts 2 px, arrow slides 2 px, icon tile rotates -4°; QR primary lifts 2 px; secondary lifts 1 px and border turns pine-700. |
-| Focus-visible | 3 px `#1F6F5C` ring, 3 px offset. Never removed. |
+| Hover | Save lifts 2 px, arrow slides 2 px, icon tile rotates -4°; QR primary lifts 2 px; secondary lifts 1 px and border turns asphalt-700. |
+| Focus-visible | 3 px `#15171A` ring, 3 px offset. Never removed. |
 | Active | Save scales to 0.99 and drops 0–2 px. |
 | Busy | Save reads "Opening contact…", hint changes to the "Add contact" instruction, arrow icon becomes a spinner, pointer events off. Resets after 3.2 s or `pageshow`. |
 | Disabled | Not used. Export actions stay enabled and guard with a toast + focus to the URL field. |
@@ -54,9 +54,9 @@ The gallery in `design/ui-design/component-gallery.html` renders the library-onl
 
 | State | Visual |
 |---|---|
-| Default | Surface background, 1.5 px border, placeholder `#62716A`. |
-| Hover | Border darkens to 38% pine. |
-| Focus | Border pine-800 plus 4 px soft lime halo. |
+| Default | Surface background, 1.5 px border, placeholder `#646867`. |
+| Hover | Border darkens to 38% asphalt. |
+| Focus | Border asphalt-800 plus 4 px soft tape halo. |
 | Invalid | `aria-invalid="true"`, danger border, error text below with `role="alert"`. |
 | Filled | Value shown as normalized URL after submit. |
 | Disabled | Not used. |
@@ -69,23 +69,23 @@ The gallery in `design/ui-design/component-gallery.html` renders the library-onl
 
 ## Toast
 
-Fixed bottom center, dark pine pill, cream 13 px text, `role="status"` + `aria-live="polite"`. Shows for 2.8 s. One toast at a time; a new message resets the timer. Messages: "QR updated…", "PNG downloaded…", "SVG downloaded…", "Add a valid card link first.", "Could not create the PNG…".
+Fixed bottom center, dark asphalt pill, cream 13 px text, `role="status"` + `aria-live="polite"`. Shows for 2.8 s. One toast at a time; a new message resets the timer. Messages: "QR updated…", "PNG downloaded…", "SVG downloaded…", "Add a valid card link first.", "Could not create the PNG…".
 
 ## Detail row
 
 **Anatomy:** 42 px icon tile → label (uppercase 11 px) + value (15 px, wraps) → optional trailing arrow.
 
-**States:** link default, link hover (surface tint, icon tile flips to pine/lime, arrow shifts up-right), focus-visible ring, static (location, no arrow), external (up-right arrow, new tab), empty list (single sentence).
+**States:** link default, link hover (surface tint, icon tile flips to asphalt/tape, arrow shifts up-right), focus-visible ring, static (location, no arrow), external (up-right arrow, new tab), empty list (single sentence).
 
 **Keyboard:** each linked row is one tab stop. `aria-label` reads "Email: value" so the label is not lost in the value alone.
 
 ## Eyebrow / section label
 
-Small dot or 22 px line + uppercase tracked text. Dark-surface version uses lime dot and cream 76%; light version uses pine dot and muted-strong text.
+Small dot or 22 px line + uppercase tracked text. Dark-surface version uses tape dot and cream 76%; light version uses asphalt dot and muted-strong text.
 
 ## QR poster and frame
 
-Poster: lime/pine top strip, brand line, square white frame, serif name, role line, dark instruction pill, small URL. Frame: 14 px padding, 20 px radius, border line, SVG scaled to width. Empty state: dashed border, centered sentence, min-height 260 px. Print: poster only, A6 portrait, frame fixed at 72 mm.
+Poster: tape/asphalt top strip, brand line, square white frame, serif name, role line, dark instruction pill, small URL. Frame: 14 px padding, 20 px radius, border line, SVG scaled to width. Empty state: dashed border, centered sentence, min-height 260 px. Print: poster only, A6 portrait, frame fixed at 72 mm.
 
 ## QR status note
 
@@ -93,7 +93,7 @@ Amber warning or pale green success block, 17 px icon + 12.5 px semibold text, r
 
 ## Light top bar (QR studio)
 
-Brand mark (32 px rounded square with lime card glyph) + "bcards" + "Preview card" back link with left arrow. 44 px minimum height. Focus ring on both links.
+Brand mark (32 px rounded square with tape card glyph) + "bcards" + "Preview card" back link with left arrow. 44 px minimum height. Focus ring on both links.
 
 ## Focus order summary
 

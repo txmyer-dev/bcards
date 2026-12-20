@@ -44,10 +44,10 @@ Never use serif for labels, helper text or buttons. Never use all-caps for value
 - **Canvas:** flat with two soft radial washes. No pattern or image needed.
 - **Shell (desktop):** large ambient shadow below, very soft contact shadow close in. No hard border.
 - **Mobile:** no shell shadow; the hero's rounded bottom edge separates it from the paper panel.
-- **Save button / primary button:** dark gradient with inner top highlight and a deep pine shadow. The icon tile is the brightest point on the button.
+- **Save button / primary button:** solid amber with ink text, an inner top highlight and a soft asphalt shadow. The icon tile is asphalt with an amber icon.
 - **QR poster:** strongest shadow on the page; it should feel like a physical print proof on the desk.
-- **Inputs:** 1 px inset shadow at rest; lime focus halo, not a drop shadow.
-- **Toast:** deep pine pill with a long soft shadow so it floats above content.
+- **Inputs:** 1 px inset shadow at rest; tape focus halo, not a drop shadow.
+- **Toast:** deep asphalt pill with a long soft shadow so it floats above content.
 
 Do not mix elevation with thick borders. Borders are reserved for inputs, secondary buttons, poster frame, QR frame and separators.
 
@@ -65,7 +65,7 @@ Do not mix elevation with thick borders. Borders are reserved for inputs, second
 | Save hover | 2 px lift, shadow deepens, icon tile rotates -4° and scales 1.04, arrow slides 2 px. | 200–250 ms ease-out |
 | Save press | Scale .99, no lift. | 180 ms |
 | Save busy | Arrow icon swaps to loader and spins. Label/hint update in place. | 900 ms linear spin |
-| Row hover | Surface tint fades in, icon tile flips to pine/lime, arrow shifts +2/-2 px. | 180 ms ease |
+| Row hover | Surface tint fades in, icon tile flips to asphalt/tape, arrow shifts +2/-2 px. | 180 ms ease |
 | Focus | Ring appears instantly; no scale or bounce. | — |
 | QR update | QR swaps in place; no flip or morph. Toast slides up 16 px. | 200 ms |
 | Reduced motion | All animation/transition durations become 0.01 ms, one iteration. | — |

@@ -3,7 +3,7 @@ QR Studio — Desktop (1440×900)                          [S1] Poster | [S2] Co
 |  [mark] bcards                                                             <- Preview card |
 |                                                                                          |
 |  +----------------------------------+  +----------------------------------------------+  |
-|  | [lime/pine top bar]              |  |  * QR CODE                                   |  |
+|  | [tape/asphalt top bar]              |  |  * QR CODE                                   |  |
 |  |      * DIGITAL BUSINESS CARD     |  |  Put my card                                 |  |
 |  |                                  |  |  in their hands.                             |  |
 |  |   +--------------------------+   |  |  Print this code on a card, badge or table   |  |
@@ -31,14 +31,14 @@ QR Studio — Desktop (1440×900)                          [S1] Poster | [S2] Co
 Annotations
 A1: Two columns, max width 1120 px, centered. Poster 430 px, gap up to 80 px, panel max width 540 px.
 A2: Both columns are vertically centered against each other. Top bar shares the same max width.
-A3: Poster is the visual anchor: white surface, lime/pine top strip, large QR, serif name, dark instruction pill, small URL.
+A3: Poster is the visual anchor: white surface, tape/asphalt top strip, large QR, serif name, dark instruction pill, small URL.
 A4: Page uses the same warm canvas washes as the card page, so the two pages feel like one product.
 A5: The controls panel uses a stronger serif headline than the card panel, since the QR studio is a task page.
 
 States
 - Same state model as the mobile QR frame.
-- Hover on buttons lifts 1–2 px; secondary buttons pick up a dark pine border.
-- Toast is fixed at bottom center, pill shaped, dark pine, max width viewport minus 32 px.
+- Hover on buttons lifts 1–2 px; secondary buttons pick up a dark asphalt border.
+- Toast is fixed at bottom center, pill shaped, dark asphalt, max width viewport minus 32 px.
 
 Flow hooks
 - Brand / Preview card → card page.

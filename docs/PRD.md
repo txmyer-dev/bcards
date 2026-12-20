@@ -168,7 +168,7 @@
 
 - One owner and one card. The owner can edit a JavaScript object and run a terminal command.
 - The card will be public at an HTTPS address; the QR will be generated from that public address.
-- The owner wants a single fixed brand look (dark pine hero, warm paper, lime accent), not a theme switcher.
+- The owner wants a single brand look that matches felani.am (asphalt hero, concrete paper, amber accent). It follows the system light/dark setting, with no theme switcher.
 - A direct vCard link is the most reliable no-app save path when the server sends the correct MIME type.
 
 **Open questions for the owner**

@@ -82,7 +82,7 @@ Design choices:
 - Local server returns `text/vcard; charset=utf-8` for `/contact.vcf`.
 - Chromium at 390×844 and 1440×900: no console errors, no horizontal overflow, save button within the first mobile viewport (536–612 px in an 844 px tall screen).
 - QR studio: local-address warning, invalid-link error, valid-link rebuild, PNG download, SVG download, and an independent decoder reading the QR as the expected URL.
-- Contrast ratios: hero text 12.3:1, hero secondary 7.8:1, body ink on paper 14.5:1, muted on paper 5.2:1, warning 8.3:1, success 7.6:1, error 5.4:1.
+- Contrast ratios: hero text 14.5:1, hero secondary 8.6:1, body ink on paper 16.7:1, muted on paper 6.0:1, warning 6.8:1, success 5.4:1, error 5.4:1.
 
 ## Theme tokens
 

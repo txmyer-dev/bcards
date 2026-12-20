@@ -22,7 +22,7 @@ window.CARD = {
   linkedin: "", // e.g. "https://www.linkedin.com/in/your-handle"
 
   // Optional photo and monogram. Place the photo in app/assets/ first.
-  // With no photo, the card shows your initials on a lime tile.
+  // With no photo, the card shows your initials on a tape tile.
   photo: "assets/tony.jpg",
   initials: "", // leave blank to use your first and last initial
 

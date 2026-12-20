@@ -2,7 +2,7 @@ Card — Mobile (375×812)                                         [S1] Hero
 +----------------------------------------------------------------------+
 |  * DIGITAL BUSINESS CARD                                             |
 |                                                                      |
-|  (O)  initials tile, 70×70, lime                                     |
+|  (O)  initials tile, 70×70, tape                                     |
 |                                                                      |
 |  Hello, I'm                                                          |
 |  Maya Chen                                                           |
@@ -11,7 +11,7 @@ Card — Mobile (375×812)                                         [S1] Hero
 |                                                                      |
 |  [*] Portland, OR                                                    |
 +----------------------------------------------------------------------+
-   rounded bottom corners; dark pine hero; watermark initials
+   rounded bottom corners; dark asphalt hero; watermark initials
 
 [S2] Save block
 +----------------------------------------------------------------------+
