@@ -56,10 +56,6 @@ body.card-page {
 .avatar__initials {
   font-size: 31px;
 }
-.hero__hello {
-  margin-bottom: 8px;
-  font-size: 14px;
-}
 .hero__name {
   font-size: clamp(2.9rem, calc(13 * var(--vw)), 3.65rem);
 }
@@ -172,17 +168,10 @@ body.card-page {
   aspect-ratio: 1;
   margin: 0;
 }
-.card-page .hero__hello {
-  grid-column: 2;
-  grid-row: 1;
-  align-self: end;
-  margin: 0 0 4px;
-  font-size: 16px;
-  line-height: 1.2;
-}
 .card-page .hero__name {
   grid-column: 2;
-  grid-row: 2;
+  grid-row: 1 / 4;
+  align-self: center;
   font-size: clamp(2.5rem, calc(14 * var(--vw)), 4rem);
   line-height: 0.95;
 }
