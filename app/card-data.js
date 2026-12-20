@@ -21,7 +21,7 @@ window.CARD = {
   // Social links, shown as buttons at the bottom of the card in this order.
   // Paste the full profile address. Blank ones stay hidden.
   social: {
-    linkedin: "", // e.g. "https://www.linkedin.com/in/your-handle"
+    linkedin: "https://www.linkedin.com/in/txmyer",
     instagram: "",
     facebook: "",
     youtube: "",
